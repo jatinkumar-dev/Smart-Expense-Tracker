@@ -65,10 +65,16 @@ Total spending is recalculated.
 Analytics chart is refreshed.
 User can export records to CSV if required.
 Installation
+
+
 Step 1: Clone or Download Project
 git clone <repository-link>
+
+
 Step 2: Install Required Libraries
 pip install customtkinter matplotlib
+
+
 Step 3: Run Application
 python app2.py
 Project Structure
